@@ -1,10 +1,10 @@
-# Rainbow Warrior : kit de publication (v1)
+# Rainbow Warrior : kit de publication (v2)
 
 ## Titre + description (TikTok / Instagram)
 ```
 Juillet 85 : ce bateau va couler cette nuit. Et toi, t'es journaliste au Monde. 🚢
 
-L'histoire vraie de l'enquête qui a forcé un gouvernement à avouer.
+L'histoire vraie d'un scandale d'État : l'enquête après laquelle le gouvernement a fini par avouer.
 
 Sources :
 NZHistory : https://nzhistory.govt.nz/rainbow-warrior-sunk-in-auckland
@@ -24,5 +24,5 @@ Franchement, aujourd'hui, une enquête comme ça forcerait encore un gouvernemen
 
 ## Titre YouTube (≤ 100 caractères)
 ```
-Juillet 1985 : le bateau qu'un gouvernement a coulé (histoire vraie) #shorts
+Juillet 1985 : le bateau coulé par des agents français (histoire vraie) #shorts
 ```
