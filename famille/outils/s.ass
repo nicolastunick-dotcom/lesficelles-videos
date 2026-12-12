@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BorderStyle,Outline,Alignment,MarginV
+Style: D,Arial,34,&H00FFFFFF,&H00000000,1,3,2,330
+[Events]
+Format: Layer,Start,End,Style,Text
+Dialogue: 0,0:00:00.40,0:00:01.70,D,Berlin, 1er avril
+Dialogue: 0,0:00:01.70,0:00:04.02,D,1933, 10 heures.
+Dialogue: 0,0:00:04.02,0:00:04.86,D,Des SA devant
+Dialogue: 0,0:00:04.86,0:00:06.28,D,ton magasin. Hitler
+Dialogue: 0,0:00:06.28,0:00:07.06,D,est chancelier depuis
+Dialogue: 0,0:00:07.06,0:00:08.02,D,deux mois. Ce
+Dialogue: 0,0:00:08.02,0:00:09.12,D,samedi, les nazis
+Dialogue: 0,0:00:09.12,0:00:10.04,D,boycottent les commerces
+Dialogue: 0,0:00:10.04,0:00:11.12,D,juifs. Tu vends
+Dialogue: 0,0:00:11.12,0:00:12.42,D,des chaussures. Ta
+Dialogue: 0,0:00:12.42,0:00:13.40,D,petite Ruth, 5
+Dialogue: 0,0:00:13.40,0:00:14.20,D,ans, se cache
+Dialogue: 0,0:00:14.20,0:00:15.44,D,derrière ton comptoir.
+Dialogue: 0,0:00:15.44,0:00:17.12,D,Papa, pourquoi ils
+Dialogue: 0,0:00:17.12,0:00:18.14,D,font ça ?
+Dialogue: 0,0:00:18.98,0:00:20.34,D,Ça va passer.
+Dialogue: 0,0:00:21.12,0:00:22.52,D,Ça passe toujours.
+Dialogue: 0,0:00:22.64,0:00:23.72,D,Ça passe pas.
+Dialogue: 0,0:00:23.76,0:00:24.84,D,En 35, les
+Dialogue: 0,0:00:24.84,0:00:25.62,D,lois de Nuremberg
+Dialogue: 0,0:00:25.62,0:00:26.22,D,te retirent tes
+Dialogue: 0,0:00:26.22,0:00:27.36,D,droits de citoyen.
+Dialogue: 0,0:00:27.36,0:00:28.14,D,Tes droits partent
+Dialogue: 0,0:00:28.14,0:00:29.12,D,un par un
+Dialogue: 0,0:00:29.12,0:00:29.82,D,et chaque étape
+Dialogue: 0,0:00:29.82,0:00:31.18,D,a l'air supportable.
+Dialogue: 0,0:00:31.22,0:00:32.88,D,Novembre 38, des
+Dialogue: 0,0:00:32.88,0:00:34.34,D,synagogues brûlent, des
+Dialogue: 0,0:00:34.34,0:00:35.06,D,milliers d'hommes sont
+Dialogue: 0,0:00:35.06,0:00:36.74,D,arrêtés. À l'aube,
+Dialogue: 0,0:00:36.74,0:00:38.26,D,des bottes. Trois
+Dialogue: 0,0:00:38.26,0:00:38.82,D,coups à ta
+Dialogue: 0,0:00:38.82,0:00:41.70,D,porte. Toi, avec
+Dialogue: 0,0:00:41.70,0:00:42.58,D,nous. Ton fils
+Dialogue: 0,0:00:42.58,0:00:43.92,D,te regarde. Occupe-toi
+Dialogue: 0,0:00:43.92,0:00:45.18,D,de ta mère
+Dialogue: 0,0:00:45.58,0:00:46.06,D,et de tes
+Dialogue: 0,0:00:46.06,0:00:47.26,D,sœurs. On t'emmène
+Dialogue: 0,0:00:47.26,0:00:48.64,D,à Sachsenhausen, un
+Dialogue: 0,0:00:48.64,0:00:49.96,D,camp. La porte
+Dialogue: 0,0:00:49.96,0:00:51.28,D,se referme. Et
+Dialogue: 0,0:00:51.28,0:00:52.38,D,là, c'est toi,
+Dialogue: 0,0:00:52.38,0:00:53.52,D,le fils. T'as
+Dialogue: 0,0:00:53.52,0:00:54.48,D,14 ans et
+Dialogue: 0,0:00:54.48,0:00:55.12,D,ta petite sœur
+Dialogue: 0,0:00:55.12,0:00:57.22,D,pleure. Il revient
+Dialogue: 0,0:00:57.22,0:00:59.06,D,quand ? T'as
+Dialogue: 0,0:00:59.06,0:01:00.28,D,pas de réponse.
+Dialogue: 0,0:01:00.32,0:01:01.32,D,Partie 2 :
+Dialogue: 0,0:01:01.32,0:01:03.08,D,le ghetto. Abonne-toi.
